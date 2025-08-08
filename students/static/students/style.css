@@ -1,0 +1,69 @@
+body {
+  background-color: #f4f7fb;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2.text-primary {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+table {
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table th {
+  background-color: #3a3f51;
+  color: #fff;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+}
+
+table td {
+  vertical-align: middle;
+}
+
+.btn {
+  border-radius: 20px;
+  font-weight: 500;
+  padding: 6px 16px;
+}
+
+.btn-warning {
+  color: #fff;
+}
+
+.btn-danger {
+  color: #fff;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+  width: 100%;
+  padding: 10px 14px;
+  border: 2px solid #ced4da;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #fdfdff;
+  transition: 0.3s ease;
+  box-shadow: inset 0 0 4px rgba(0,0,0,0.05);
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus {
+  border-color: #4e89ff;
+  box-shadow: 0 0 0 4px rgba(78, 137, 255, 0.2);
+  background-color: #ffffff;
+  outline: none;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}

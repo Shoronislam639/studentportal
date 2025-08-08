@@ -1,0 +1,16 @@
+{% extends 'students/base.html' %}
+{% block content %}
+<h2 class="mb-4">👤 Your Student Profile</h2>
+
+<table class="table table-bordered shadow">
+  <tr><th>Name</th><td>{{ student.name }}</td></tr>
+  <tr><th>Email</th><td>{{ student.email }}</td></tr>
+  <tr><th>Phone</th><td>{{ student.number }}</td></tr>
+  <tr><th>Subject</th><td>{{ student.subject }}</td></tr>
+  <tr><th>Roll</th><td>{{ student.roll }}</td></tr>
+</table>
+
+<div class="mt-3">
+  <a href="{% url 'student_update' student.pk %}" class="btn btn-warning">✏️ Update Info</a>
+</div>
+{% endblock %}
